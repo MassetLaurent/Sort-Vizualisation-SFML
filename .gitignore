@@ -1,1 +1,5 @@
+/bin
+/External
 *.vs
+sortVizualisation.vcxproj
+sortVizualisation.vcxproj.user

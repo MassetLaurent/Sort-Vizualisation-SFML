@@ -12,14 +12,15 @@ int main()
 	const float HEIGHT_F = float(HEIGHT);
 
 	sf::RenderWindow window(sf::VideoMode({ WIDTH,HEIGHT }), "Sorting algorythm vizualisation ", sf::Style::Default);
-	sf::Font font("font.ttf");
+
+	sf::Font font("Res/fonts/font.ttf");
 	sf::Text text(font,"Bubble sort");
 	text.setFillColor(sf::Color::White);
 	text.setCharacterSize(64);
 	sf::FloatRect textBounds = text.getGlobalBounds();
 	text.setPosition({ WIDTH / 2.f - textBounds.size.x / 2.f, 0.f });
 
-	sf::SoundBuffer b1("compare.mp3");
+	sf::SoundBuffer b1("Res/Audio/compare.mp3");
 	sf::Sound swapSound(b1);
 	sf::Sound compareSound(b1);
 	compareSound.setVolume(15);
